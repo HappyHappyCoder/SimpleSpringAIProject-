@@ -1,6 +1,7 @@
+# Maven / build output
 target/
-.mvn/wrapper/maven-wrapper.jar
 !.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.jar
 
 # IDE
 .idea/
@@ -20,9 +21,25 @@ target/
 .DS_Store
 Thumbs.db
 *.swp
-*.tmp
+*.swo
+*~
 
-# Logs / local secrets
+# Logs / temporary files
 *.log
+*.tmp
+*.bak
+*.orig
+*.rej
+hs_err_pid*
+replay_pid*
+
+# Environment / local secrets
 .env
 .env.*
+*.local
+
+# Java artifacts
+*.class
+*.jar
+*.war
+*.ear

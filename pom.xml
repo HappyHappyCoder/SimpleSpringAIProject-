@@ -15,7 +15,7 @@
     <artifactId>SimpleSpringAIProject</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>SimpleSpringAIProject</name>
-    <description>Simple Spring AI chat project</description>
+    <description>基于 Spring Boot 3.5.3 与 Spring AI 1.1.7 的极简中文聊天接口示例</description>
 
     <properties>
         <java.version>21</java.version>
